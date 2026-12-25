@@ -46,20 +46,20 @@
     "release": "bumpp package.json --execute=\"pnpm release:changelog\" --commit --all --push --tag"
   },
   "dependencies": {
-    "csstype": "^3.2.3"
+    "csstype": "^3.2.4"
   },
   "devDependencies": {
-    "@pengzhanbo/oxc-config": "^2.14.0",
-    "@types/node": "^26.6.6",
+    "@pengzhanbo/oxc-config": "^2.15.3",
+    "@types/node": "^26.6.12",
     "bumpp": "^12.3.0",
     "conventional-changelog": "^8.1.3",
-    "conventional-changelog-angular": "^9.4.0",
-    "oxfmt": "^0.77.0",
-    "oxlint": "^1.92.0",
-    "oxlint-tsgolint": "^7.0.2006",
-    "stylelint": "^18.0.0",
-    "tsdown": "^0.23.7",
-    "typescript": "^7.0.2"
+    "conventional-changelog-angular": "^9.4.3",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "stylelint": "^18.3.0",
+    "tsdown": "^0.23.12",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "stylelint": ">=18.0.0"
@@ -69,5 +69,5 @@
     "npm": ">=9",
     "pnpm": ">=12"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.30.1"
 }

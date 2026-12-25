@@ -7,7 +7,7 @@ trustPolicyExclude:
 shellEmulator: true
 
 overrides:
-  baseline-browser-mapping: ^2.11.35
+  baseline-browser-mapping: ^2.11.46
 permissions:
   tsdown:
     skills: false
