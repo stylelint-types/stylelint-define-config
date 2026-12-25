@@ -1,3 +1,10 @@
+# [18.3.0](https://github.com/stylelint-types/stylelint-define-config/compare/v18.0.0...v18.3.0) (2026-12-25)
+
+### Features
+
+- added `except: ["with-alpha-component"]` to `color-function-alias-notation` ([9b2f0dc](https://github.com/stylelint-types/stylelint-define-config/commit/9b2f0dc3fbb9270b4d0b08bbaee2e445e5ccf462))
+- update stylelint to `18.3.0` ([63a577d](https://github.com/stylelint-types/stylelint-define-config/commit/63a577d1de8c9cbd97e48665590e36a9456e17c7))
+
 # [18.0.0](https://github.com/stylelint-types/stylelint-define-config/compare/v17.15.0...v18.0.0) (2026-11-08)
 
 ### Bug Fixes
